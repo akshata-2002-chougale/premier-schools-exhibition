@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premier Schools Exhibition — Find every school under one roof</title>
+<meta name="description" content="Premier Schools Exhibition (PSE) brings 80+ schools together for one weekend. Compare curricula, meet admissions teams and reserve your free pass.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__logo" href="#main">
+      <span class="site-header__logo-mark" aria-hidden="true">PSE</span>
+      <span class="site-header__logo-text">Premier Schools Exhibition</span>
+    </a>
+
+    <button class="site-header__menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span class="visually-hidden">Menu</span>
+      <span class="site-header__menu-icon" aria-hidden="true"></span>
+    </button>
+
+    <nav class="site-header__nav" id="primary-nav" aria-label="Primary">
+      <ul class="site-header__nav-list">
+        <li><a href="#schools">Choose a school</a></li>
+        <li><a href="#exhibition">The exhibition</a></li>
+        <li><a href="#visit">Visit us</a></li>
+      </ul>
+    </nav>
+
+    <a class="site-header__cta button button--primary" href="#visit">Get your pass</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO: dual-axis carousel -->
+  <section class="hero" aria-roledescription="carousel" aria-label="Premier Schools Exhibition highlights">
+    <svg class="hero__bunting" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+      <g class="hero__bunting-flags" id="buntingFlags"></g>
+    </svg>
+
+    <div class="hero__viewport" id="heroViewport">
+      <div class="hero__grid" id="heroGrid">
+
+        <article class="hero__slide" data-row="0" data-col="0">
+          <p class="hero__eyebrow">01 / Discover</p>
+          <h1 class="hero__title">80+ schools.<br>One weekend.<br>Endless directions.</h1>
+          <p class="hero__copy">Walk the halls of every campus in the city without leaving the exhibition floor.</p>
+          <a class="button button--primary hero__cta" href="#visit">Reserve your pass</a>
+        </article>
+
+        <article class="hero__slide" data-row="0" data-col="1">
+          <p class="hero__eyebrow">02 / Discover</p>
+          <h1 class="hero__title">Meet admissions teams,<br>not brochures.</h1>
+          <p class="hero__copy">Ask the questions that actually decide where your child belongs.</p>
+          <a class="button button--primary hero__cta" href="#schools">Browse schools</a>
+        </article>
+
+        <article class="hero__slide" data-row="0" data-col="2">
+          <p class="hero__eyebrow">03 / Discover</p>
+          <h1 class="hero__title">Curricula, fees and<br>campuses — side by side.</h1>
+          <p class="hero__copy">No more guesswork between prospectuses. Compare it all in one afternoon.</p>
+          <a class="button button--primary hero__cta" href="#schools">Compare now</a>
+        </article>
+
+        <article class="hero__slide" data-row="1" data-col="0">
+          <p class="hero__eyebrow">04 / Outcomes</p>
+          <h1 class="hero__title">Real classrooms.<br>Real students.<br>Real results.</h1>
+          <p class="hero__copy">See where alumni went next, straight from the schools that sent them there.</p>
+          <a class="button button--primary hero__cta" href="#exhibition">See the floor plan</a>
+        </article>
+
+        <article class="hero__slide" data-row="1" data-col="1">
+          <p class="hero__eyebrow">05 / Outcomes</p>
+          <h1 class="hero__title">Scholarship counselling,<br>on the spot.</h1>
+          <p class="hero__copy">Bring your questions. Leave with a shortlist and a plan.</p>
+          <a class="button button--primary hero__cta" href="#exhibition">Meet the counsellors</a>
+        </article>
+
+        <article class="hero__slide" data-row="1" data-col="2">
+          <p class="hero__eyebrow">06 / Outcomes</p>
+          <h1 class="hero__title">Seats are limited.<br>Passes are free.</h1>
+          <p class="hero__copy">Reserve now — last year's exhibition sold out four days early.</p>
+          <a class="button button--primary hero__cta" href="#visit">Reserve your pass</a>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="hero__controls">
+      <div class="hero__axis-group" aria-label="Move between stories">
+        <button class="hero__arrow hero__arrow--left" type="button" data-action="col-prev" aria-label="Previous story">‹</button>
+        <button class="hero__arrow hero__arrow--right" type="button" data-action="col-next" aria-label="Next story">›</button>
+      </div>
+
+      <div class="hero__dots" id="heroDots" role="tablist" aria-label="Choose a story"></div>
+
+      <div class="hero__axis-group" aria-label="Move within story">
+        <button class="hero__arrow hero__arrow--up" type="button" data-action="row-prev" aria-label="Previous chapter, this story">↑</button>
+        <button class="hero__arrow hero__arrow--down" type="button" data-action="row-next" aria-label="Next chapter, this story">↓</button>
+      </div>
+
+      <button class="hero__play-pause" type="button" data-action="toggle-play" aria-pressed="false">
+        <span class="visually-hidden">Pause automatic slideshow</span>
+        <span class="hero__play-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <p class="visually-hidden" role="status" aria-live="polite" id="heroAnnouncer"></p>
+  </section>
+
+  <!-- PARTICIPATING SCHOOL LOGOS -->
+  <section class="logos" aria-label="Participating schools">
+    <h2 class="logos__heading">120 schools already on the floor plan</h2>
+
+    <div class="logos__viewport">
+      <ul class="logos__row logos__row--left" aria-hidden="true" id="logosRowA"></ul>
+      <ul class="logos__row logos__row--right" aria-hidden="true" id="logosRowB"></ul>
+    </div>
+
+    <h3 class="visually-hidden">Full list of participating schools</h3>
+    <ul class="visually-hidden" id="logosList"></ul>
+  </section>
+
+  <!-- CHOOSE THE SCHOOL -->
+  <section class="schools" id="schools" aria-roledescription="carousel" aria-label="Choose the school">
+    <div class="schools__head">
+      <p class="schools__eyebrow">Choose the school</p>
+      <h2 class="schools__heading">Four ways to start narrowing it down</h2>
+    </div>
+
+    <div class="schools__viewport" id="schoolsViewport">
+      <ul class="schools__grid" id="schoolsGrid">
+        <li class="schools__card">
+          <svg class="schools__badge" viewBox="0 0 56 64" aria-hidden="true">
+            <path d="M28 2 L52 11 V33 C52 49 28 62 28 62 C28 62 4 49 4 33 V11 Z" fill="#14213D" stroke="#D9A441" stroke-width="2"/>
+            <text x="28" y="38" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#D9A441">OAK</text>
+          </svg>
+          <h3 class="schools__card-title">Oakridge International</h3>
+          <p class="schools__card-copy">IB curriculum, 40-acre campus, strong in the sciences.</p>
+          <a class="schools__card-link" href="#">View profile</a>
+        </li>
+        <li class="schools__card">
+          <svg class="schools__badge" viewBox="0 0 56 64" aria-hidden="true">
+            <path d="M28 2 L52 11 V33 C52 49 28 62 28 62 C28 62 4 49 4 33 V11 Z" fill="#14213D" stroke="#D9A441" stroke-width="2"/>
+            <text x="28" y="38" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#D9A441">RVR</text>
+          </svg>
+          <h3 class="schools__card-title">Riverdale Grammar</h3>
+          <p class="schools__card-copy">A century-old grammar tradition with a modern arts wing.</p>
+          <a class="schools__card-link" href="#">View profile</a>
+        </li>
+        <li class="schools__card">
+          <svg class="schools__badge" viewBox="0 0 56 64" aria-hidden="true">
+            <path d="M28 2 L52 11 V33 C52 49 28 62 28 62 C28 62 4 49 4 33 V11 Z" fill="#14213D" stroke="#D9A441" stroke-width="2"/>
+            <text x="28" y="38" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#D9A441">HIL</text>
+          </svg>
+          <h3 class="schools__card-title">Hillcrest Academy</h3>
+          <p class="schools__card-copy">Boarding and day options, nationally ranked athletics.</p>
+          <a class="schools__card-link" href="#">View profile</a>
+        </li>
+        <li class="schools__card">
+          <svg class="schools__badge" viewBox="0 0 56 64" aria-hidden="true">
+            <path d="M28 2 L52 11 V33 C52 49 28 62 28 62 C28 62 4 49 4 33 V11 Z" fill="#14213D" stroke="#D9A441" stroke-width="2"/>
+            <text x="28" y="38" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#D9A441">STM</text>
+          </svg>
+          <h3 class="schools__card-title">St. Mary's College</h3>
+          <p class="schools__card-copy">Values-led education with a well-funded scholarship program.</p>
+          <a class="schools__card-link" href="#">View profile</a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="schools__dots" id="schoolsDots" role="tablist" aria-label="Choose a school card"></div>
+  </section>
+
+  <!-- EXHIBITION HIGHLIGHTS -->
+  <section class="exhibition" id="exhibition" aria-roledescription="carousel" aria-label="What's on at the exhibition">
+    <div class="exhibition__head">
+      <p class="exhibition__eyebrow">On the floor</p>
+      <h2 class="exhibition__heading">Six reasons to block out the whole afternoon</h2>
+      <button class="exhibition__play-pause" type="button" data-action="toggle-play" aria-pressed="false">
+        <span class="visually-hidden">Pause automatic slideshow</span>
+        <span class="exhibition__play-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <div class="exhibition__viewport" id="exhibitionViewport">
+      <ul class="exhibition__track" id="exhibitionTrack">
+        <li class="exhibition__card">
+          <svg class="exhibition__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M9 2h6M10 2v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V2"/>
+            <path d="M8 16h8"/>
+          </svg>
+          <h3>Live STEM demos</h3><p>Robotics, chemistry and coding stations running all day.</p>
+        </li>
+        <li class="exhibition__card">
+          <svg class="exhibition__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="8" r="5"/>
+            <path d="M8.5 12.5 7 22l5-3 5 3-1.5-9.5"/>
+          </svg>
+          <h3>Scholarship counselling</h3><p>One-on-one slots with funding advisors from 30 schools.</p>
+        </li>
+        <li class="exhibition__card">
+          <svg class="exhibition__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M15 9l-2 6-6 2 2-6 6-2z"/>
+          </svg>
+          <h3>Campus tour booths</h3><p>360° walk-throughs of campuses you can't visit in a day.</p>
+        </li>
+        <li class="exhibition__card">
+          <svg class="exhibition__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M12 2l2.6 6.6L21 9l-5.2 4.4L17.4 21 12 17l-5.4 4 1.6-7.6L3 9l6.4-.4z" stroke-linejoin="round"/>
+          </svg>
+          <h3>Sports &amp; arts showcase</h3><p>Live performances and talent demos on the main stage.</p>
+        </li>
+        <li class="exhibition__card">
+          <svg class="exhibition__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M21 12a8 8 0 1 1-3.5-6.6"/>
+            <path d="M21 4v5h-5"/>
+            <path d="M9 9h.01M12 9h3M9 13h6"/>
+          </svg>
+          <h3>Parent Q&amp;A theatre</h3><p>Panel sessions answering the questions every parent asks.</p>
+        </li>
+        <li class="exhibition__card">
+          <svg class="exhibition__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M3 12h13M11 6l5 6-5 6"/>
+            <circle cx="19" cy="12" r="2"/>
+          </svg>
+          <h3>Career pathway talks</h3><p>What each curriculum actually opens up after graduation.</p>
+        </li>
+      </ul>
+    </div>
+
+    <div class="exhibition__controls">
+      <button class="exhibition__arrow exhibition__arrow--left" type="button" data-action="prev" aria-label="Previous highlight">‹</button>
+      <div class="exhibition__dots" id="exhibitionDots" role="tablist" aria-label="Choose a highlight"></div>
+      <button class="exhibition__arrow exhibition__arrow--right" type="button" data-action="next" aria-label="Next highlight">›</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="visit">
+  <div class="site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="site-footer__logo">PSE</span>
+      <p class="site-footer__tag">Premier Schools Exhibition</p>
+    </div>
+
+    <div class="site-footer__block">
+      <h2 class="site-footer__heading">Visit us</h2>
+      <address class="site-footer__address">
+        Grand Pavilion, City Convention Centre<br>
+        12–13 September, 10:00–18:00
+      </address>
+    </div>
+
+    <div class="site-footer__block">
+      <h2 class="site-footer__heading">Contact</h2>
+      <p><a href="mailto:hello@pseexhibition.example">hello@pseexhibition.example</a></p>
+      <p><a href="tel:+10000000000">+1 (000) 000-0000</a></p>
+    </div>
+
+    <div class="site-footer__block">
+      <h2 class="site-footer__heading">Follow</h2>
+      <ul class="site-footer__social">
+        <li><a href="#" aria-label="PSE on Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="PSE on Facebook">Facebook</a></li>
+        <li><a href="#" aria-label="PSE on LinkedIn">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="site-footer__copyright">© 2026 Premier Schools Exhibition. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
